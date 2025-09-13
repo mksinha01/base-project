@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Docker Web Server</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🐳 Docker Web</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Welcome to My Docker Web Server!</h1>
+                <p>This is a simple web server running inside a Docker container.</p>
+                <button onclick="showTime()" class="btn">Show Current Time</button>
+                <div id="time-display"></div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <h2>About This Project</h2>
+                <div class="cards">
+                    <div class="card">
+                        <h3>🐳 Docker</h3>
+                        <p>This website is containerized using Docker for easy deployment and portability.</p>
+                    </div>
+                    <div class="card">
+                        <h3>🌐 Nginx</h3>
+                        <p>Served by nginx web server, known for its high performance and reliability.</p>
+                    </div>
+                    <div class="card">
+                        <h3>📱 Responsive</h3>
+                        <p>Built with responsive design to work on all devices and screen sizes.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container">
+                <h2>Get In Touch</h2>
+                <p>This is a demo project showcasing Docker containerization.</p>
+                <div class="stats">
+                    <div class="stat">
+                        <span class="number">1</span>
+                        <span class="label">Docker Container</span>
+                    </div>
+                    <div class="stat">
+                        <span class="number">3</span>
+                        <span class="label">Web Pages</span>
+                    </div>
+                    <div class="stat">
+                        <span class="number">100%</span>
+                        <span class="label">Containerized</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Docker Web Server Project. Built with ❤️ and Docker!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

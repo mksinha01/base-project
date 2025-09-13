@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  web:
+    build: .
+    container_name: my-web-server-dev
+    ports:
+      - "8080:80"
+    volumes:
+      # Mount source for live editing during development
+      - ./src:/usr/share/nginx/html:ro
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+      - web_logs:/var/log/nginx
+    environment:
+      - NGINX_HOST=localhost
+      - NGINX_PORT=80
+    networks:
+      - webnet
+    restart: unless-stopped
+
+volumes:
+  web_logs:
+    driver: local
+
+networks:
+  webnet:
+    driver: bridge
